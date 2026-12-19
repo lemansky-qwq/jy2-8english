@@ -45,11 +45,11 @@
 <p>Welcome to our English learning forum! Here, four students share their experiences, useful methods and personal goals. Let's learn from one another and make progress together.</p>
 <div class="hero-meta"><span>4 student posts</span><span>Four student contributions</span><span>Our English Project</span></div></section>
 <div class="layout"><section class="main"><div class="section-heading"><h2>Latest Discussions</h2><span>4 posts · All topics</span></div><article class="post"><div class="avatar" data-avatar="A" style="background:#5c9ee0" title="Group member photo">A</div><div>
-<div class="post-top"><span class="username">lmy</span></div><h3>How can I improve my speaking?</h3><p>I used to feel nervous when I ...</p>
+<div class="post-top"><span class="username">lmy</span></div><h3>How can I improve my speaking?</h3><p>Hey everyone, I want to improve my English speaking. But when I try to talk, I often forget words and feel nervous. lol It’s a little frustrating. What helped you most? Any easy tips for daily practice? Thanks :)</p>
 <div class="post-footer"><span>Posted by LMY-LAB</span></div><div class="post-actions"><button class="post-action like" type="button" aria-pressed="false"><span class="action-icon" aria-hidden="true">♥</span><span>Like</span></button><button class="post-action save" type="button" aria-pressed="false"><span class="action-icon" aria-hidden="true">★</span><span>Save</span></button></div></div></article><article class="post"><div class="avatar" data-avatar="B" style="background:#42a58a" title="Group member photo">B</div><div>
-<div class="post-top"><span class="username">潮哥</span></div><h3>标题</h3><p>114514</p><p>1919810</p>
+<div class="post-top"><span class="username">潮哥</span></div><p>For the question you raised,I would offer some tips on how to speak English well.First of all,it is advisable that spend more time in listening and speaking English.What’s more,speak up bravely and don’t be afraid of making mistakes,after all,practice is the best teacher for everyone.</p><p>By the way,you can also practice with AI in your daily spare time. and grammar is the most difficult problem for me. I always confuse the usage of various tenses. I also often confuse the fixed collection of phrases. Who can give me some advice?</p>
 <div class="post-footer"><span>Posted by LMY-LAB</span></div><div class="post-actions"><button class="post-action like" type="button" aria-pressed="false"><span class="action-icon" aria-hidden="true">♥</span><span>Like</span></button><button class="post-action save" type="button" aria-pressed="false"><span class="action-icon" aria-hidden="true">★</span><span>Save</span></button></div></div></article><article class="post"><div class="avatar" data-avatar="C" style="background:#e4a14e" title="Group member photo">C</div><div>
-<div class="post-top"><span class="username">csh</span></div><h3>标题</h3><p>114514</p><p>1919810</p>
+<div class="post-top"><span class="username">3nnnn</span></div><p>I really agree with you that the grammar is difficult to learn.But for me,I  am used to summarizing the main features of every grammar.Some time words can help I    recognize the corret tenses.You can imitate my method and master its keys.Try to find the similarities.Of course,what matters most is the practice.Don't just do mindless practice,remembering to accumulate the fixed collection of phrases in every articles what you read.But when I am writing a passage,I can't find the correct words to describe my feelings or limit the sentences.There are many junior words and errors in my passage.How can I deal with it?</p>
 <div class="post-footer"><span>Posted by LMY-LAB</span></div><div class="post-actions"><button class="post-action like" type="button" aria-pressed="false"><span class="action-icon" aria-hidden="true">♥</span><span>Like</span></button><button class="post-action save" type="button" aria-pressed="false"><span class="action-icon" aria-hidden="true">★</span><span>Save</span></button></div></div></article><article class="post"><div class="avatar" data-avatar="D" style="background:#8b7bd0" title="Group member photo">D</div><div>
 <div class="post-top"><span class="username">lxy</span></div><h3>标题</h3><p>114514</p><p>1919810</p>
 <div class="post-footer"><span>Posted by LMY-LAB</span></div><div class="post-actions"><button class="post-action like" type="button" aria-pressed="false"><span class="action-icon" aria-hidden="true">♥</span><span>Like</span></button><button class="post-action save" type="button" aria-pressed="false"><span class="action-icon" aria-hidden="true">★</span><span>Save</span></button></div></div></article></section>
@@ -57,6 +57,28 @@
 
 <section class="side-card"><h2>Our Group</h2><div class="members"><div class="member"><span class="mini-avatar" data-avatar="A" style="background:#5c9ee0">A</span><span>2班16</span></div><div class="member"><span class="mini-avatar" data-avatar="B" style="background:#42a58a">B</span><span>2班51</span></div><div class="member"><span class="mini-avatar" data-avatar="C" style="background:#e4a14e">C</span><span>2班6</span></div><div class="member"><span class="mini-avatar" data-avatar="D" style="background:#8b7bd0">D</span><span>2班21</span></div></div></section></aside></div></main>
 <footer class="footer">Made by our English group · Learn together, grow together.</footer>
+<audio id="bgMusic" src="music/xtw.mp3" loop></audio>
+
+<script>
+const music = document.getElementById("bgMusic");
+
+async function startMusic() {
+    try {
+        await music.play();
+        document.removeEventListener("click", startMusic);
+        document.removeEventListener("keydown", startMusic);
+    } catch (e) {
+        console.log("Waiting for user interaction");
+    }
+}
+
+// 进入页面立即尝试
+startMusic();
+
+// 被浏览器拦截后，第一次交互自动播放
+document.addEventListener("click", startMusic);
+document.addEventListener("keydown", startMusic);
+</script>
 <script>
 /*
  * AVATAR SETTINGS
@@ -66,10 +88,10 @@
  * Leave a value as "" to keep the letter placeholder.
  */
 const AVATARS = {
-  A: "images/member-a.jpg",
-  B: "images/member-b.jpg",
-  C: "images/member-c.jpg",
-  D: "images/member-d.jpg"
+  A: "image/wo.jpg",
+  B: "image/chao.png",
+  C: "image/3nnnn.jpg",
+  D: "image/yue.jpg"
 };
 
 document.querySelectorAll("[data-avatar]").forEach(element => {
@@ -80,8 +102,16 @@ document.querySelectorAll("[data-avatar]").forEach(element => {
   const img = document.createElement("img");
   img.src = path;
   img.alt = "Student " + key;
-  img.onerror = () => img.remove();
-  element.appendChild(img);
+  img.onload = () => {
+    // Remove the placeholder letter so it cannot show through or beside the photo.
+    element.textContent = "";
+    element.appendChild(img);
+  };
+  img.onerror = () => {
+    // Keep the original letter only when the photo cannot be loaded.
+    element.textContent = key;
+    console.error("Avatar failed to load:", img.src);
+  };
 });
 
 // These buttons are visual interactions only; their states are not saved to a server.
